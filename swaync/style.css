@@ -1,0 +1,166 @@
+* {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 13px;
+}
+
+/* ---- CONTROL CENTER ---- */
+.control-center {
+    background: rgba(14, 16, 21, 0.82);
+    backdrop-filter: blur(18px);
+    border-radius: 14px;
+    border: 1px solid rgba(136, 192, 208, 0.1);
+    color: #d8dee9;
+    padding: 16px 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+/* ---- NOTIFICATION ROW ---- */
+.notification-row {
+    background: transparent;
+    padding: 2px 0;
+}
+
+.notification-background {
+    background: rgba(20, 23, 30, 0.0);
+    border-radius: 6px;
+    border: none;
+    border-bottom: 1px solid rgba(76, 86, 106, 0.15);
+    color: #d8dee9;
+    padding: 14px 4px;
+    margin: 0;
+    transition: all 0.2s ease;
+}
+
+.notification-background:last-child {
+    border-bottom: none;
+}
+
+.notification-background:hover {
+    background: rgba(136, 192, 208, 0.04);
+}
+
+/* Glowing thread accent on hover */
+.notification-background:hover .notification-default-action {
+    box-shadow: inset 2px 0 0 rgba(136, 192, 208, 0.6),
+                inset 3px 0 12px rgba(136, 192, 208, 0.06);
+}
+
+.notification-background .summary {
+    color: #eceff4;
+    font-weight: 600;
+    font-size: 13px;
+    letter-spacing: 0.01em;
+}
+
+.notification-background .time {
+    color: #4c566a;
+    font-size: 11px;
+}
+
+.notification-background .body {
+    color: #6b7a96;
+    line-height: 1.5;
+    font-size: 12px;
+    margin-top: 2px;
+}
+
+/* ---- CLOSE BUTTON ---- */
+.close-button {
+    background: transparent;
+    border: none;
+    color: #4c566a;
+    padding: 0;
+    min-width: 20px;
+    min-height: 20px;
+    border-radius: 50%;
+    transition: color 0.15s ease;
+}
+
+.close-button:hover {
+    background: transparent;
+    color: #bf616a;
+    border: none;
+    box-shadow: none;
+}
+
+/* ---- WIDGET TITLE ---- */
+.widget-title {
+    color: #4c566a;
+    font-weight: 500;
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    padding: 4px 4px 10px;
+    text-transform: uppercase;
+}
+
+/* ---- MPRIS ---- */
+.widget-mpris {
+    background: rgba(20, 23, 30, 0.6);
+    border-radius: 8px;
+    border: 1px solid rgba(76, 86, 106, 0.2);
+    color: #d8dee9;
+    padding: 10px;
+    margin-bottom: 12px;
+}
+
+.widget-mpris-player {
+    padding: 4px 8px;
+}
+
+.widget-mpris-title {
+    color: #eceff4;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.widget-mpris-subtitle {
+    color: #4c566a;
+    font-size: 11px;
+}
+
+/* ---- BUTTONS GRID ---- */
+.widget-buttons-grid {
+    padding: 0 0 12px;
+}
+
+.widget-buttons-grid > flowbox > flowboxchild > button {
+    background: rgba(30, 34, 44, 0.6);
+    color: #6b7a96;
+    border-radius: 6px;
+    border: 1px solid rgba(76, 86, 106, 0.2);
+    padding: 10px 16px;
+    font-size: 15px;
+    transition: all 0.15s ease;
+    min-width: 48px;
+}
+
+.widget-buttons-grid > flowbox > flowboxchild > button:hover {
+    background: rgba(136, 192, 208, 0.08);
+    color: #88c0d0;
+    border-color: rgba(136, 192, 208, 0.25);
+}
+
+/* ---- SCROLLED WINDOW (notification list area) ---- */
+scrolledwindow {
+    border: none;
+}
+
+/* ---- DND TOGGLE ---- */
+.widget-dnd {
+    background: transparent;
+    border: none;
+    color: #4c566a;
+    padding: 4px;
+    margin-bottom: 6px;
+}
+
+.widget-dnd > switch {
+    border-radius: 20px;
+    border: 1px solid rgba(76, 86, 106, 0.3);
+    background: rgba(30, 34, 44, 0.6);
+}
+
+.widget-dnd > switch:checked {
+    background: rgba(136, 192, 208, 0.15);
+    border-color: rgba(136, 192, 208, 0.4);
+}
